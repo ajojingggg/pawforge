@@ -10,7 +10,7 @@ Virtual pet apps are either too simple (Tamagotchi clones) or too complex (simul
 - Pet lovers who want a fun virtual companion experience
 - Gamers who enjoy casual RPG progression mechanics
 - Xiaomi ecosystem users looking for integrated smart pet monitoring
-- Young adults and teens (14-30) who love cute + gamified apps
+- Young adults and teens (14–30) who love cute + gamified apps
 
 ## How It Uses MiMo Models
 
@@ -55,12 +55,12 @@ Virtual pet apps are either too simple (Tamagotchi clones) or too complex (simul
 - **Progressive unlock** — harder adventures unlock only after completing prerequisite challenges
 - **Zustand state** for instant UI updates without API latency
 
-## Pages (15 total)
+## Pages (16 total)
 Landing, Auth, Onboarding, Dashboard, Explore, Adventure Detail (dynamic), Care, Pet Stats, Inventory/Forge, Leaderboard, Rewards, Progress, Devices, Shop
 
 ## Tech Stack
 Next.js 14, TypeScript, Tailwind CSS, Framer Motion, Zustand, Lucide React
 
 ## Links
-- **GitHub:** (pending push)
-- **Live Demo:** (pending deploy)
+- **Live Demo:** https://pawforge.vercel.app
+- **GitHub:** https://github.com/ajojingggg/pawforge
